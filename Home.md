@@ -1,6 +1,6 @@
-Python 1st In Class Programming
-Author: Sahaja Adavelli
-Class ID: 01
+**### Python 1st In Class Programming**<br>
+**## Author: Sahaja Adavelli**<br>
+**## Class ID: 01**<br>
 
 Python is an interpreted, Indentation, object-oriented, open source, portable language with dynamic semantics.
 ICP’s 
