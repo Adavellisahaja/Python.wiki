@@ -14,7 +14,7 @@ Python is an interpreted, Indentation, object-oriented, open source, portable la
 
 
 
-2. ### Input the input string as a list of characters from console, delete at least 2 characters and reverse the resultant string.<br>
+### 2.Input the input string as a list of characters from console, delete at least 2 characters and reverse the resultant string.<br>
 Code:<br>
 ![](https://github.com/Adavellisahaja/Python/blob/master/ICP1/Document/img1.PNG)
 
@@ -53,4 +53,4 @@ Output:<br>
 
 
 ### Conclusion
-Learnt how basic operations, Loops, if statements, range works in python and implemented them.
+Learnt how basic of operations, Loops, if statements, range and how they works in python and implemented them.
