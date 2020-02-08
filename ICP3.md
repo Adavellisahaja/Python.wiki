@@ -22,7 +22,7 @@ Output:<br>
 
 <br>
 Output: <br>
-![](https://github.com/Adavellisahaja/Python/blob/master/ICP3/Documentation/img6.PNG)
+![](https://github.com/Adavellisahaja/Python/blob/master/ICP3/Documentation/imh6.PNG)
 
 
 <br>
