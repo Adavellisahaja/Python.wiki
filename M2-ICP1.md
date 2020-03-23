@@ -79,4 +79,4 @@ Without changing the optimizer :
 ![](https://github.com/Adavellisahaja/Python/blob/master/DeepLearning/ICP1/Documentation/img2.PNG)
 
 
-I have change the optimizer from ‘adam’ to ‘rmsprop’ and increased epochs to 200, we can observe that there is decrease in accuracy
+I have change the optimizer from ‘adam’ to ‘rmsprop’ and increased epochs to 200, we can observe that there is increase in accuracy
